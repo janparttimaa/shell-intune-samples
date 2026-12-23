@@ -212,7 +212,7 @@ fi
 
 # Skip Dock configuration if the marker file already exists
 if [[ "$skipIfDockConfigured" == true && -f "$dockConfiguredMarker" ]]; then
-    echo "$(date) | Dock marker found - skipping Dock configuration"
+    echo "$(date) | Dock marker found - Skipping Dock configuration"
     update_swift_dialog success "Dock configuration skipped as planned"
     exit 0
 fi
