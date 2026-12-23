@@ -22,6 +22,7 @@
 appname="Dock"                                                                                  # The name of our script
 waitForApps=true                                                                                # Wait for all specified applications to be installed before configuring the Dock.
 abmcheck=true                                                                                   # Execute this script if this device is ABM managed
+skipIfDockConfigured=true                                                                       # Skip configuration if the user already has the Dock marker file
 dockutilpkg="https://github.com/kcrawford/dockutil/releases/download/3.1.3/dockutil-3.1.3.pkg"  # URL of dockutil installer
 logandmetadir="/Library/Logs/Microsoft/IntuneScripts/$appname"                                  # The location of our logs and last updated data
 log="$logandmetadir/$appname.log"                                                               # The location of the script log file
@@ -47,8 +48,9 @@ uid=$(id -u "${currentUser}")
 # Current User home folder - do it this way in case the folder isn't in /Users
 userHome=$(dscl . -read /users/${currentUser} NFSHomeDirectory | cut -d " " -f 2)
 
-# Path to plist
+# Path to plist and marker file
 plist="${userHome}/Library/Preferences/com.apple.dock.plist"
+dockConfiguredMarker="${userHome}/Library/Preferences/.dockconfigured"
 
 # Determine the correct settings app
 if [[ -e "/System/Applications/System Settings.app" ]]; then
@@ -148,7 +150,7 @@ configure_dock_with_dockutil () {
 
     killall -KILL Dock
     
-    touch "/Users/$currentUser/Library/Preferences/.dockconfigured"
+    touch "$dockConfiguredMarker"
     update_swift_dialog success "Configured dock..."
 }
 
@@ -206,6 +208,13 @@ if [ "$abmcheck" = true ]; then
   else
     echo "$(date) | Device is ABM Managed"
   fi
+fi
+
+# Skip Dock configuration if the marker file already exists
+if [[ "$skipIfDockConfigured" == true && -f "$dockConfiguredMarker" ]]; then
+    echo "$(date) | Dock marker found - skipping Dock configuration"
+    update_swift_dialog success "Dock configuration skipped as planned"
+    exit 0
 fi
 
 # Check if apps are installed
