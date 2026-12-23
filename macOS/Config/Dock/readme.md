@@ -61,6 +61,19 @@ Applications are added in the following order:
 9. Company Portal
 10. System Settings (or System Preferences on older macOS versions)
 
+```
+dockapps=(  "/System/Applications/$LaunchPadApp"
+            "/Applications/Microsoft Edge.app"
+            "/Applications/Microsoft Outlook.app"
+            "/Applications/Microsoft Word.app"
+            "/Applications/Microsoft Excel.app"
+            "/Applications/Microsoft PowerPoint.app"
+            "/Applications/Microsoft OneNote.app"
+            "/Applications/Microsoft Teams.app"
+            "/Applications/Company Portal.app"
+            "/System/Applications/$settingsApp")
+```
+
 The user's Downloads folder is also added as a stack, displayed as a fan and sorted by date added.
 
 To customize the layout, edit the `dockapps` array. Use the actual bundle paths of applications in your environment and arrange them in the required order. Remove applications that should not be included, particularly if `waitForApps=true`.
