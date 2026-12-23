@@ -99,11 +99,11 @@ Wed Dec 23 09:00:00 EET 2026 | Checking MDM Profile Type
 Enrolled via DEP: Yes
 Wed Dec 23 09:00:01 EET 2026 | Device is ABM Managed
 Wed Dec 23 09:00:01 EET 2026 | Waiting for apps to be installed...
-Wed Dec 23 09:00:01 EET 2026 |     Updating Swift Dialog monitor for Dock to [wait]
+Wed Dec 23 09:00:01 EET 2026 | Updating Swift Dialog monitor for Dock to [wait]
 Wed Dec 23 09:00:01 EET 2026 | All apps are installed
 Wed Dec 23 09:00:01 EET 2026 | Configuring dock with dockutil
 Wed Dec 23 09:00:01 EET 2026 | dockutil is already present
-Wed Dec 23 09:00:01 EET 2026 |     Updating Swift Dialog monitor for Dock to [wait]
+Wed Dec 23 09:00:01 EET 2026 | Updating Swift Dialog monitor for Dock to [wait]
 Wed Dec 23 09:00:02 EET 2026 | Adding /System/Applications/Apps.app to Dock...
 Wed Dec 23 09:00:02 EET 2026 | Adding /Applications/Microsoft Edge.app to Dock...
 Wed Dec 23 09:00:03 EET 2026 | Adding /Applications/Microsoft Outlook.app to Dock...
@@ -114,7 +114,7 @@ Wed Dec 23 09:00:05 EET 2026 | Adding /Applications/Microsoft OneNote.app to Doc
 Wed Dec 23 09:00:05 EET 2026 | Adding /Applications/Microsoft Teams.app to Dock...
 Wed Dec 23 09:00:06 EET 2026 | Adding /Applications/Company Portal.app to Dock...
 Wed Dec 23 09:00:06 EET 2026 | Adding /System/Applications/System Settings.app to Dock...
-Wed Dec 23 09:00:07 EET 2026 |     Updating Swift Dialog monitor for Dock to [success]
+Wed Dec 23 09:00:07 EET 2026 | Updating Swift Dialog monitor for Dock to [success]
 ```
 
 The script also attempts to create the marker at the end but does not log marker creation separately. SwiftDialog status messages appear only if swiftDialog is installed.
@@ -130,7 +130,7 @@ Wed Dec 23 09:15:00 EET 2026 | Checking MDM Profile Type
 Enrolled via DEP: Yes
 Wed Dec 23 09:15:01 EET 2026 | Device is ABM Managed
 Wed Dec 23 09:15:01 EET 2026 | Dock marker found - Skipping Dock configuration
-Wed Dec 23 09:15:01 EET 2026 |     Updating Swift Dialog monitor for Dock to [success]
+Wed Dec 23 09:15:01 EET 2026 | Updating Swift Dialog monitor for Dock to [success]
 ```
 
 **Exit status:** `0`. The user keeps the existing Dock layout.
