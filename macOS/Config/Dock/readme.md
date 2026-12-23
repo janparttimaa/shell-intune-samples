@@ -292,7 +292,9 @@ If users should be able to request a standard Dock layout themselves, use the in
 
 The older `dockv5.sh` is also available for the original self-service workflow, with `waitForApps=false` and the preferred configuration method.
 
-See [Add an unmanaged macOS PKG app to Microsoft Intune](https://learn.microsoft.com/en-us/intune/intune-service/apps/macos-unmanaged-pkg) for post-install script requirements. An example of the original deployment is included in [this video](Config%20Dock%20via%20Company%20Portal.mp4).
+See [Add an unmanaged macOS PKG app to Microsoft Intune](https://learn.microsoft.com/en-us/intune/intune-service/apps/macos-unmanaged-pkg) for post-install script requirements. An example of the original deployment is included in [this video](Config%20Dock%20via%20Company%20Portal.mp4):
+
+https://github.com/user-attachments/assets/c565611d-a798-4b64-847f-04f69955b04d
 
 ## Manual testing
 
