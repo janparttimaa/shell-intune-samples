@@ -277,7 +277,7 @@ To protect users' current Dock arrangements while configuring new Macs automatic
 
 In the [Intune admin center](https://intune.microsoft.com/), go to **Devices > By platform > macOS > Manage devices > Scripts** and add the appropriate script.
 
-Suggested settings:
+Suggested settings (example):
 
 | Intune setting | Marker script | Dock configuration script |
 | --- | --- | --- |

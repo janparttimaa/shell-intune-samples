@@ -18,7 +18,7 @@ Ensure Full Disk Access is granted to the Microsoft Intune Management Agent befo
 
 For more information, see [Privacy Preferences Policy Control](https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a/web).
 
-## Script Settings
+## Script Settings (example)
 
 Deploy this script as a **Custom Attribute** rather than a standard shell script.
 

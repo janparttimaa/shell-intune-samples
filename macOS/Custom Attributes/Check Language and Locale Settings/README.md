@@ -47,7 +47,7 @@ Language identifiers and locale strings may vary depending on the user's configu
 1. Download [CheckLanguageAndLocaleSettings.zsh](./CheckLanguageAndLocaleSettings.zsh).
 2. Sign in to the [Microsoft Intune admin center](https://intune.microsoft.com/).
 3. Navigate to **Devices > By platform > macOS > Organize devices > Custom attributes for macOS** and select **Add**.
-4. Configure the custom attribute using the following settings:
+4. Configure the custom attribute using the following settings (example):
 
    | Setting | Value |
    | --- | --- |
